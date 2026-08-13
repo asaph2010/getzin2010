@@ -1,0 +1,1854 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Premium Portfolio of Asaph Getzin - Network Engineer, Cyber Security Specialist & Full Stack Developer">
+  <title>Asaph Getzin | Portfolio</title>
+  <!-- Google Fonts: Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet">
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Floating Background Blobs -->
+  <div class="blob blob-1"></div>
+  <div class="blob blob-2"></div>
+  <div class="blob blob-3"></div>
+
+  <!-- Header & Navigation -->
+  <header class="header">
+    <nav class="navbar">
+      <div class="nav-container">
+        <a href="#hero" class="logo">
+          <span class="logo-glow">Asaph</span>.Getzin
+        </a>
+
+        <input type="checkbox" id="nav-toggle" class="nav-toggle">
+        <label for="nav-toggle" class="nav-toggle-label">
+          <span></span>
+          <span></span>
+          <span></span>
+        </label>
+
+        <ul class="nav-menu">
+          <li><a href="#hero" class="nav-link">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+          <li><a href="#certificates" class="nav-link">Certificates</a></li>
+          <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+      <div class="hero-container">
+        <div class="hero-content">
+          <h2 class="hero-tagline">Welcome to my Cyber Citadel</h2>
+          <h1 class="hero-name">Asaph Getzin</h1>
+
+          <!-- Pure CSS Title Rotator -->
+          <div class="dynamic-titles-wrapper">
+            <div class="dynamic-titles">
+              <div class="dynamic-title">Network Engineer</div>
+              <div class="dynamic-title">Cyber Security Specialist</div>
+              <div class="dynamic-title">Full Stack Developer</div>
+              <div class="dynamic-title">Network Engineer</div>
+            </div>
+          </div>
+
+          <p class="hero-description">
+            I build secure networks, modern web applications, and innovative IT solutions. Protecting assets, deploying
+            automated systems, and writing high-efficiency code is my craft.
+          </p>
+          <div class="hero-buttons">
+            <a href="#contact" class="btn btn-primary">Contact Me</a>
+            <!-- Fake download link for CV demonstrating CSS hover glows -->
+            <a href="#" class="btn btn-secondary" download>
+              Download CV
+              <svg class="btn-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                <polyline points="7 10 12 15 17 10" />
+                <line x1="12" y1="15" x2="12" y2="3" />
+              </svg>
+            </a>
+          </div>
+        </div>
+        <div class="hero-image-area">
+          <div class="avatar-ring-outer"></div>
+          <div class="avatar-ring-inner"></div>
+          <div class="profile-image-container">
+            <img src="images/profile.png" alt="Asaph Getzin Profile Avatar" class="profile-img">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" class="about-section">
+      <div class="section-header">
+        <h2 class="section-title">About Me</h2>
+        <div class="title-bar"></div>
+      </div>
+      <div class="about-container">
+        <div class="about-bio">
+          <p class="bio-text">
+            For over 5 years, I have been designing, securing, and deploying enterprise-level technical architectures.
+            Combining my deep expertise in network topologies, information security operations, and modern web
+            application development, I bridge the gap between secure physical network boundaries and high-scale,
+            public-facing software systems.
+          </p>
+          <p class="bio-text">
+            My passion is automation and digital fortresses. Whether configuring redundant core Cisco infrastructures,
+            building sandboxed network monitoring tools, or coding low-latency APIs in Python and React, I execute with
+            precision and a security-first mindset.
+          </p>
+
+          <div class="about-grid">
+            <div class="about-metric">
+              <span class="metric-num">5+</span>
+              <span class="metric-label">Years of Experience</span>
+            </div>
+            <div class="about-metric">
+              <span class="metric-num">100+</span>
+              <span class="metric-label">Global Certifications</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="specialization-cards">
+          <!-- Card 1: Networking -->
+          <div class="spec-card glass-card">
+            <div class="card-glow"></div>
+            <div class="spec-icon-wrapper">
+              <svg class="spec-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2">
+                <rect x="2" y="2" width="20" height="8" rx="2" ry="2" />
+                <rect x="2" y="14" width="20" height="8" rx="2" ry="2" />
+                <line x1="6" y1="6" x2="6.01" y2="6" />
+                <line x1="6" y1="18" x2="6.01" y2="18" />
+                <line x1="20" y1="6" x2="20.01" y2="6" />
+                <line x1="20" y1="18" x2="20.01" y2="18" />
+              </svg>
+            </div>
+            <h3>Networking</h3>
+            <p>Designing redundant routing topologies, WAN optimization, and dynamic routing protocols (BGP/OSPF).</p>
+          </div>
+          <!-- Card 2: Cyber Security -->
+          <div class="spec-card glass-card">
+            <div class="card-glow"></div>
+            <div class="spec-icon-wrapper">
+              <svg class="spec-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+              </svg>
+            </div>
+            <h3>Cyber Security</h3>
+            <p>Securing networks, threat hunting, deploying next-gen firewalls, vulnerability assessments, and
+              penetration testing.</p>
+          </div>
+          <!-- Card 3: Web Development -->
+          <div class="spec-card glass-card">
+            <div class="card-glow"></div>
+            <div class="spec-icon-wrapper">
+              <svg class="spec-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2">
+                <polyline points="16 18 22 12 16 6" />
+                <polyline points="8 6 2 12 8 18" />
+                <line x1="14" y1="4" x2="10" y2="20" />
+              </svg>
+            </div>
+            <h3>Web Development</h3>
+            <p>Developing modern responsive applications with performance-focused React, Next.js, and secure RESTful
+              APIs.</p>
+          </div>
+          <!-- Card 4: Cloud Computing -->
+          <div class="spec-card glass-card">
+            <div class="card-glow"></div>
+            <div class="spec-icon-wrapper">
+              <svg class="spec-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2">
+                <path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z" />
+              </svg>
+            </div>
+            <h3>Cloud Computing</h3>
+            <p>Deploying hybrid environments, Infrastructure-as-code automation (Terraform), and secure VPC peering
+              structures.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills-section">
+      <div class="section-header">
+        <h2 class="section-title">My Skillset</h2>
+        <div class="title-bar"></div>
+      </div>
+      <div class="skills-container">
+        <!-- Skill Card Group: Infrastructure & Security -->
+        <div class="skill-category glass-card">
+          <div class="card-glow"></div>
+          <h3 class="category-title">Infrastructure & Security</h3>
+          <div class="skills-list">
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>Networking</span>
+                <span>95%</span>
+              </div>
+              <div class="skill-progress-bg">
+                <div class="skill-progress-bar" style="--percent: 95%;"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>Cisco Technologies</span>
+                <span>90%</span>
+              </div>
+              <div class="skill-progress-bg">
+                <div class="skill-progress-bar" style="--percent: 90%;"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>Linux Administration</span>
+                <span>90%</span>
+              </div>
+              <div class="skill-progress-bg">
+                <div class="skill-progress-bar" style="--percent: 90%;"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>Python Scripting</span>
+                <span>85%</span>
+              </div>
+              <div class="skill-progress-bg">
+                <div class="skill-progress-bar" style="--percent: 85%;"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Skill Card Group: Web & Backend Development -->
+        <div class="skill-category glass-card">
+          <div class="card-glow"></div>
+          <h3 class="category-title">Web & Backend Dev</h3>
+          <div class="skills-list">
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>HTML5 & Semantic Web</span>
+                <span>100%</span>
+              </div>
+              <div class="skill-progress-bg">
+                <div class="skill-progress-bar" style="--percent: 100%;"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>CSS3 & Modern Layouts</span>
+                <span>100%</span>
+              </div>
+              <div class="skill-progress-bg">
+                <div class="skill-progress-bar" style="--percent: 100%;"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>JavaScript (ES6+)</span>
+                <span>85%</span>
+              </div>
+              <div class="skill-progress-bg">
+                <div class="skill-progress-bar" style="--percent: 85%;"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>MySQL & DB Administration</span>
+                <span>90%</span>
+              </div>
+              <div class="skill-progress-bg">
+                <div class="skill-progress-bar" style="--percent: 90%;"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Skill Card Group: Modern Frameworks -->
+        <div class="skill-category glass-card">
+          <div class="card-glow"></div>
+          <h3 class="category-title">Frameworks & Services</h3>
+          <div class="skills-list">
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>Next.js</span>
+                <span>85%</span>
+              </div>
+              <div class="skill-progress-bg">
+                <div class="skill-progress-bar" style="--percent: 85%;"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>React.js</span>
+                <span>80%</span>
+              </div>
+              <div class="skill-progress-bg">
+                <div class="skill-progress-bar" style="--percent: 80%;"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>Node.js</span>
+                <span>80%</span>
+              </div>
+              <div class="skill-progress-bg">
+                <div class="skill-progress-bar" style="--percent: 80%;"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>Laravel Framework</span>
+                <span>75%</span>
+              </div>
+              <div class="skill-progress-bg">
+                <div class="skill-progress-bar" style="--percent: 75%;"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Timeline Section -->
+    <section id="experience" class="experience-section">
+      <div class="section-header">
+        <h2 class="section-title">Professional Timeline</h2>
+        <div class="title-bar"></div>
+      </div>
+      <div class="timeline-container">
+        <div class="timeline-line"></div>
+
+        <!-- Timeline Item 1 -->
+        <div class="timeline-item left">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content glass-card">
+            <div class="card-glow"></div>
+            <span class="timeline-date">2026 - Present</span>
+            <h3 class="timeline-role">Senior Network Engineer</h3>
+            <h4 class="timeline-company">CyberSec Infrastructure Ltd.</h4>
+            <p>Designed and managed enterprise network infrastructures. Engineered complex core routing networks,
+              integrated SD-WAN setups, and orchestrated zero-trust network boundaries across multiple datacenters.</p>
+          </div>
+        </div>
+
+        <!-- Timeline Item 2 -->
+        <div class="timeline-item right">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content glass-card">
+            <div class="card-glow"></div>
+            <span class="timeline-date">2024 - 2026</span>
+            <h3 class="timeline-role">Software Engineer</h3>
+            <h4 class="timeline-company">Helix Web Systems</h4>
+            <p>Developed full-stack web applications. Led development of secure REST APIs, automated pipeline scripts,
+              and dynamic dashboard web clients using Next.js, Node.js, and Laravel.</p>
+          </div>
+        </div>
+
+        <!-- Timeline Item 3 -->
+        <div class="timeline-item left">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content glass-card">
+            <div class="card-glow"></div>
+            <span class="timeline-date">2022 - 2024</span>
+            <h3 class="timeline-role">IT Support Engineer</h3>
+            <h4 class="timeline-company">Apex Global Solutions</h4>
+            <p>Maintained enterprise IT systems. Optimized hardware availability, diagnosed LAN/WAN connection faults,
+              managed Active Directory nodes, and audited backup restoration integrity.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="education-section">
+      <div class="section-header">
+        <h2 class="section-title">Education & Credentials</h2>
+        <div class="title-bar"></div>
+      </div>
+      <div class="education-container">
+        <!-- Card 1: Master Degree -->
+        <div class="education-card glass-card">
+          <div class="card-glow"></div>
+          <div class="edu-icon-wrapper">
+            <svg class="edu-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2">
+              <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+              <path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5" />
+            </svg>
+          </div>
+          <span class="edu-year">2021 - 2022</span>
+          <h3>Master Degree</h3>
+          <h4>M.Sc. in Cybersecurity and Networks</h4>
+          <p>Advanced studies in cryptographic systems, threat mitigations, cyber intelligence, and software-defined
+            network management.</p>
+        </div>
+
+        <!-- Card 2: Bachelor Degree -->
+        <div class="education-card glass-card">
+          <div class="card-glow"></div>
+          <div class="edu-icon-wrapper">
+            <svg class="edu-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2">
+              <path d="M12 2L2 7l10 5 10-5-10-5z" />
+              <path d="M2 17l10 5 10-5M2 12l10 5 10-5" />
+            </svg>
+          </div>
+          <span class="edu-year">2017 - 2021</span>
+          <h3>Bachelor Degree</h3>
+          <h4>B.Sc. in Computer Science</h4>
+          <p>Core curriculum in database design, operating systems, data structures and algorithms, network engineering,
+            and discrete mathematics.</p>
+        </div>
+
+        <!-- Card 3: Certifications -->
+        <div class="education-card glass-card">
+          <div class="card-glow"></div>
+          <div class="edu-icon-wrapper">
+            <svg class="edu-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="8" r="7" />
+              <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88" />
+            </svg>
+          </div>
+          <span class="edu-year">Ongoing Achievements</span>
+          <h3>Certifications</h3>
+          <ul class="cert-list">
+            <li>Cisco CCNP Enterprise</li>
+            <li>CompTIA Security+</li>
+            <li>AWS Certified Solutions Architect</li>
+            <li>Certified Ethical Hacker (CEH)</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services-section">
+      <div class="section-header">
+        <h2 class="section-title">Core Services</h2>
+        <div class="title-bar"></div>
+      </div>
+      <div class="services-container">
+        <!-- Card 1: Network Solutions -->
+        <div class="service-card glass-card">
+          <div class="card-glow"></div>
+          <div class="service-icon-wrapper">
+            <svg class="service-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="5" r="3" />
+              <circle cx="5" cy="19" r="3" />
+              <circle cx="19" cy="19" r="3" />
+              <path d="M5 16v-3a4 4 0 0 1 4-4h6a4 4 0 0 1 4 4v3" />
+              <path d="M12 8v3" />
+            </svg>
+          </div>
+          <h3>Network Solutions</h3>
+          <p>Designing dynamic, physical, and virtual topologies featuring high availability, routing optimization, and
+            detailed latency diagnostics.</p>
+        </div>
+
+        <!-- Card 2: Firewall Installation -->
+        <div class="service-card glass-card">
+          <div class="card-glow"></div>
+          <div class="service-icon-wrapper">
+            <svg class="service-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+              <line x1="8" y1="11" x2="16" y2="11" />
+              <line x1="12" y1="7" x2="12" y2="15" />
+            </svg>
+          </div>
+          <h3>Firewall Installation</h3>
+          <p>Deploying advanced NGFWs (Next-Generation Firewalls), establishing strict security policies, network
+            micro-segmentation, and intrusion logs monitoring.</p>
+        </div>
+
+        <!-- Card 3: CCTV Installation -->
+        <div class="service-card glass-card">
+          <div class="card-glow"></div>
+          <div class="service-icon-wrapper">
+            <svg class="service-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2">
+              <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z" />
+              <circle cx="12" cy="13" r="4" />
+            </svg>
+          </div>
+          <h3>CCTV Installation</h3>
+          <p>Planning and implementing physical surveillance networks, deploying IP cameras over secure dedicated
+            network layers, and setting up centralized NVR feeds.</p>
+        </div>
+
+        <!-- Card 4: Access Control -->
+        <div class="service-card glass-card">
+          <div class="card-glow"></div>
+          <div class="service-icon-wrapper">
+            <svg class="service-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2">
+              <rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
+              <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+            </svg>
+          </div>
+          <h3>Access Control</h3>
+          <p>Designing biometric and electronic security credentials networks. Ensuring strict authentication gates
+            integrated into Active Directory and secure logging.</p>
+        </div>
+
+        <!-- Card 5: Server Management -->
+        <div class="service-card glass-card">
+          <div class="card-glow"></div>
+          <div class="service-icon-wrapper">
+            <svg class="service-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2">
+              <rect x="2" y="2" width="20" height="8" rx="2" ry="2" />
+              <rect x="2" y="14" width="20" height="8" rx="2" ry="2" />
+              <line x1="6" y1="6" x2="6.01" y2="6" />
+              <line x1="6" y1="18" x2="6.01" y2="18" />
+            </svg>
+          </div>
+          <h3>Server Management</h3>
+          <p>Configuring secure Linux distributions and Windows Servers, managing hardware vitalization layers,
+            hypervisors, and automated cluster recovery plans.</p>
+        </div>
+
+        <!-- Card 6: IT Consultancy -->
+        <div class="service-card glass-card">
+          <div class="card-glow"></div>
+          <div class="service-icon-wrapper">
+            <svg class="service-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2">
+              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+            </svg>
+          </div>
+          <h3>IT Consultancy</h3>
+          <p>Guiding structural IT policy reviews, assessing technology stack performance metrics, budgeting resources,
+            and planning secure cloud migrations.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio-section">
+      <div class="section-header">
+        <h2 class="section-title">Featured Projects</h2>
+        <div class="title-bar"></div>
+      </div>
+      <div class="portfolio-grid">
+        <!-- Project 1 -->
+        <div class="project-card glass-card">
+          <div class="card-glow"></div>
+          <div class="project-img-wrapper">
+            <img src="images/project1.jpg" alt="Enterprise Network Topology Architecture" class="project-img">
+          </div>
+          <div class="project-info">
+            <h3>Enterprise Network Architecture</h3>
+            <p>Designed a multi-site redundant infrastructure featuring failover BGP routing, firewall clustering, and
+              SD-WAN endpoints.</p>
+            <div class="tech-badges">
+              <span class="badge">Cisco</span>
+              <span class="badge">BGP</span>
+              <span class="badge">OSPF</span>
+              <span class="badge">SD-WAN</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="btn btn-card">View Project</a>
+              <a href="#" class="btn btn-card-secondary" aria-label="GitHub Repository">
+                <svg class="badge-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2">
+                  <path
+                    d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+                </svg>
+                GitHub
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-card glass-card">
+          <div class="card-glow"></div>
+          <div class="project-img-wrapper">
+            <img src="images/project2.jpg" alt="Threat Detection & Firewall System Dashboard" class="project-img">
+          </div>
+          <div class="project-info">
+            <h3>Threat Detection System</h3>
+            <p>Built a customized Linux-based firewall system integrating Snort intrusion monitoring, automated IP
+              banning, and system health reporting.</p>
+            <div class="tech-badges">
+              <span class="badge">Python</span>
+              <span class="badge">Snort</span>
+              <span class="badge">Linux</span>
+              <span class="badge">Iptables</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="btn btn-card">View Project</a>
+              <a href="#" class="btn btn-card-secondary" aria-label="GitHub Repository">
+                <svg class="badge-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2">
+                  <path
+                    d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+                </svg>
+                GitHub
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="project-card glass-card">
+          <div class="card-glow"></div>
+          <div class="project-img-wrapper">
+            <img src="images/project3.jpg" alt="CyberGuard Security Dashboard Interface" class="project-img">
+          </div>
+          <div class="project-info">
+            <h3>CyberGuard Security Dashboard</h3>
+            <p>Developed a full-stack security client that visualizes infrastructure logs, active user accounts, network
+              loads, and threat vectors.</p>
+            <div class="tech-badges">
+              <span class="badge">React</span>
+              <span class="badge">Next.js</span>
+              <span class="badge">Node.js</span>
+              <span class="badge">MongoDB</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="btn btn-card">View Project</a>
+              <a href="#" class="btn btn-card-secondary" aria-label="GitHub Repository">
+                <svg class="badge-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2">
+                  <path
+                    d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+                </svg>
+                GitHub
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 4 -->
+        <div class="project-card glass-card">
+          <div class="card-glow"></div>
+          <div class="project-img-wrapper">
+            <img src="images/project4.jpg" alt="Cloud Infrastructure Architecture Deployment" class="project-img">
+          </div>
+          <div class="project-info">
+            <h3>Cloud Infrastructure Migration</h3>
+            <p>Architected AWS migration using Terraform. Set up a secure multi-VPC structure, isolated subnets, and
+              scalable Kubernetes clusters.</p>
+            <div class="tech-badges">
+              <span class="badge">AWS</span>
+              <span class="badge">Terraform</span>
+              <span class="badge">EKS</span>
+              <span class="badge">Docker</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="btn btn-card">View Project</a>
+              <a href="#" class="btn btn-card-secondary" aria-label="GitHub Repository">
+                <svg class="badge-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2">
+                  <path
+                    d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+                </svg>
+                GitHub
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 5 -->
+        <div class="project-card glass-card">
+          <div class="card-glow"></div>
+          <div class="project-img-wrapper">
+            <img src="images/project5.jpg" alt="Secure IoT Automation and Monitoring System" class="project-img">
+          </div>
+          <div class="project-info">
+            <h3>Secure IoT Automation Hub</h3>
+            <p>Designed a custom IoT server handling telemetry and real-time device control interfaces with security
+              certificates.</p>
+            <div class="tech-badges">
+              <span class="badge">Next.js</span>
+              <span class="badge">Laravel</span>
+              <span class="badge">MQTT</span>
+              <span class="badge">TLS</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="btn btn-card">View Project</a>
+              <a href="#" class="btn btn-card-secondary" aria-label="GitHub Repository">
+                <svg class="badge-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2">
+                  <path
+                    d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+                </svg>
+                GitHub
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 6 -->
+        <div class="project-card glass-card">
+          <div class="card-glow"></div>
+          <div class="project-img-wrapper">
+            <img src="images/project6.jpg" alt="AI Network Automation Script layout interface" class="project-img">
+          </div>
+          <div class="project-info">
+            <h3>Automated Network Monitor Bot</h3>
+            <p>Constructed an automated monitoring solution running on Python, parsing router logs via SSH and reporting
+              anomalies via Slack/Discord.</p>
+            <div class="tech-badges">
+              <span class="badge">Python</span>
+              <span class="badge">SSH</span>
+              <span class="badge">Docker</span>
+              <span class="badge">SlackAPI</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="btn btn-card">View Project</a>
+              <a href="#" class="btn btn-card-secondary" aria-label="GitHub Repository">
+                <svg class="badge-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2">
+                  <path
+                    d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+                </svg>
+                GitHub
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certificates Section -->
+    <section id="certificates" class="certificates-section">
+      <div class="section-header">
+        <h2 class="section-title">Certifications</h2>
+        <div class="title-bar"></div>
+        <p class="section-subtitle">100+ industry-recognized credentials across networking, security, cloud, and
+          development</p>
+      </div>
+
+      <!-- Pure CSS Filter Tabs -->
+      <div class="cert-filter-wrapper">
+        <!-- Radio inputs for filter state -->
+        <input type="radio" name="cert-filter" id="filter-all" class="cert-radio" checked>
+        <input type="radio" name="cert-filter" id="filter-networking" class="cert-radio">
+        <input type="radio" name="cert-filter" id="filter-security" class="cert-radio">
+        <input type="radio" name="cert-filter" id="filter-cloud" class="cert-radio">
+        <input type="radio" name="cert-filter" id="filter-dev" class="cert-radio">
+        <input type="radio" name="cert-filter" id="filter-devops" class="cert-radio">
+        <input type="radio" name="cert-filter" id="filter-data" class="cert-radio">
+        <input type="radio" name="cert-filter" id="filter-pm" class="cert-radio">
+
+        <!-- Tab Labels -->
+        <div class="cert-tabs">
+          <label for="filter-all" class="cert-tab">All</label>
+          <label for="filter-networking" class="cert-tab">Networking</label>
+          <label for="filter-security" class="cert-tab">Security</label>
+          <label for="filter-cloud" class="cert-tab">Cloud</label>
+          <label for="filter-dev" class="cert-tab">Development</label>
+          <label for="filter-devops" class="cert-tab">DevOps</label>
+          <label for="filter-data" class="cert-tab">Data &amp; AI</label>
+          <label for="filter-pm" class="cert-tab">Management</label>
+        </div>
+
+        <!-- Certificate Cards Grid -->
+        <div class="cert-grid">
+
+          <!-- ===== NETWORKING ===== -->
+          <div class="cert-card glass-card" data-cat="networking">
+            <div class="card-glow"></div>
+            <div class="cert-badge-icon cert-color-blue">🌐</div>
+            <div class="cert-info">
+              <h4>Cisco CCNA</h4>
+              <span class="cert-issuer">Cisco</span>
+              <span class="cert-year">2022</span>
+            </div>
+          </div>
+          <div class="cert-card glass-card" data-cat="networking">
+            <div class="card-glow"></div>
+            <div class="cert-badge-icon cert-color-blue">🌐</div>
+            <div class="cert-info">
+              <h4>Cisco CCNP Enterprise</h4>
+              <span class="cert-issuer">Cisco</span>
+              <span class="cert-year">2023</span>
+            </div>
+          </div>
+          <div class="cert-card glass-card" data-cat="networking">
+            <div class="card-glow"></div>
+            <div class="cert-badge-icon cert-color-blue">🌐</div>
+            <div class="cert-info">
+              <h4>Cisco CCIE Enterprise Infrastructure</h4>
+              <span class="cert-issuer">Cisco</span>
+              <span class="cert-year">2024</span>
+            </div>
+          </div>
+          <div class="cert-card glass-card" data-cat="networking">
+            <div class="card-glow"></div>
+            <div class="cert-badge-icon cert-color-blue">🌐</div>
+            <div class="cert-info">
+              <h4>Cisco SD-WAN Solutions</h4>
+              <span class="cert-issuer">Cisco</span>
+              <span class="cert-year">2023</span>
+            </div>
+          </div>
+          <div class="cert-card glass-card" data-cat="networking">
+            <div class="card-glow"></div>
+            <div class="cert-badge-icon cert-color-blue">🌐</div>
+            <div class="cert-info">
+              <h4>Juniper JNCIA-Junos</h4>
+              <span class="cert-issuer">Juniper Networks</span>
+              <span class="cert-year">2022</span>
+            </div>
+          </div>
+          <div class="cert-card glass-card" data-cat="networking">
+            <div class="card-glow"></div>
+            <div class="cert-badge-icon cert-color-blue">🌐</div>
+            <div class="cert-info">
+              <h4>Juniper JNCIP-SP</h4>
+              <span class="cert-issuer">Juniper Networks</span>
+              <span class="cert-year">2023</span>
+            </div>
+          </div>
+          <div class="cert-card glass-card" data-cat="networking">
+            <div class="card-glow"></div>
+            <div class="cert-badge-icon cert-color-blue">🌐</div>
+            <div class="cert-info">
+              <h4>CompTIA Network+</h4>
+              <span class="cert-issuer">CompTIA</span>
+              <span class="cert-year">2021</span>
+            </div>
+          </div>
+          <div class="cert-card glass-card" data-cat="networking">
+            <div class="card-glow"></div>
+            <div class="cert-badge-icon cert-color-blue">🌐</div>
+            <div class="cert-info">
+              <h4>Aruba Certified Mobility Associate</h4>
+              <span class="cert-issuer">HPE Aruba</span>
+              <span class="cert-year">2023</span>
+            </div>
+          </div>
+          <div class="cert-card glass-card" data-cat="networking">
+            <div class="card-glow"></div>
+            <div class="cert-badge-icon cert-color-blue">🌐</div>
+            <div class="cert-info">
+              <h4>Fortinet NSE 4 – FortiGate</h4>
+              <span class="cert-issuer">Fortinet</span>
+              <span class="cert-year">2023</span>
+            </div>
+          </div>
+          <div class="cert-card glass-card" data-cat="networking">
+            <div class="card-glow"></div>
+            <div class="cert-badge-icon cert-color-blue">🌐</div>
+            <div class="cert-info">
+              <h4>Fortinet NSE 7 – Advanced Analytics</h4>
+              <span class="cert-issuer">Fortinet</span>
+              <span class="cert-year">2024</span>
+            </div>
+          </div>
+          <div class="cert-card glass-card" data-cat="networking">
+            <div class="card-glow"></div>
+            <div class="cert-badge-icon cert-color-blue">🌐</div>
+            <div class="cert-info">
+              <h4>Nokia NRS I (IP/MPLS Routing)</h4>
+              <span class="cert-issuer">Nokia</span>
+              <span class="cert-year">2024</span>
+            </div>
+          </div>
+          <div class="cert-card glass-card" data-cat="networking">
+            <div class="card-glow"></div>
+            <div class="cert-badge-icon cert-color-blue">🌐</div>
+            <div class="cert-info">
+              <h4>Palo Alto PCNSA</h4>
+              <span class="cert-issuer">Palo Alto Networks</span>
+              <span class="cert-year">2023</span>
+            </div>
+          </div>
+          <div class="cert-card glass-card" data-cat="networking">
+            <div class="card-glow"></div>
+            <div class="cert-badge-icon cert-color-blue">🌐</div>
+            <div class="cert-info">
+              <h4>Cisco Meraki Network Associate</h4>
+              <span class="cert-issuer">Cisco</span>
+              <span class="cert-year">2022</span>
+            </div>
+          </div>
+
+          <!-- ===== SECURITY ===== -->
+          <div class="cert-card glass-card" data-cat="security">
+            <div class="card-glow"></div>
+            <div class="cert-badge-icon cert-color-red">🔒</div>
+            <div class="cert-info">
+              <h4>CompTIA Security+</h4>
+              <span class="cert-issuer">CompTIA</span>
+              <span class="cert-year">2021</span>
+            </div>
+          </div>
+          <div class="cert-card glass-card" data-cat="security">
+            <div class="card-glow"></div>
+            <div class="cert-badge-icon cert-color-red">🔒</div>
+            <div class="cert-info">
+              <h4>CompTIA CySA+</h4>
+              <span class="cert-issuer">CompTIA</span>
+              <span class="cert-year">2022</span>
+            </div>
+          </div>
+          <div class="cert-card glass-card" data-cat="security">
+            <div class="card-glow"></div>
+            <div class="cert-badge-icon cert-color-red">🔒</div>
+            <div class="cert-info">
+              <h4>CompTIA PenTest+</h4>
+              <span class="cert-issuer">CompTIA</span>
+              <span class="cert-year">2023</span>
+            </div>
+          </div>
+          <div class="cert-card glass-card" data-cat="security">
+            <div class="card-glow"></div>
+            <div class="cert-badge-icon cert-color-red">🔒</div>
+            <div class="cert-info">
+              <h4>Certified Ethical Hacker (CEH)</h4>
+              <span class="cert-issuer">EC-Council</span>
+              <span class="cert-year">2022</span>
+            </div>
+          </div>
+          <div class="cert-card glass-card" data-cat="security">
+            <div class="card-glow"></div>
+            <div class="cert-badge-icon cert-color-red">🔒</div>
+            <div class="cert-info">
+              <h4>OSCP – Offensive Security</h4>
+              <span class="cert-issuer">Offensive Security</span>
+              <span class="cert-year">2023</span>
+            </div>
+          </div>
+          <div class="cert-card glass-card" data-cat="security">
+            <div class="card-glow"></div>
+            <div class="cert-badge-icon cert-color-red">🔒</div>
+            <div class="cert-info">
+              <h4>CISSP</h4>
+              <span class="cert-issuer">(ISC)²</span>
+              <span class="cert-year">2024</span>
+            </div>
+          </div>
+          <div class="cert-card glass-card" data-cat="security">
+            <div class="card-glow"></div>
+            <div class="cert-badge-icon cert-color-red">🔒</div>
+            <div class="cert-info">
+              <h4>CISM</h4>
+              <span class="cert-issuer">ISACA</span>
+              <span class="cert-year">2024</span>
+            </div>
+          </div>
+          <div class="cert-card glass-card" data-cat="security">
+            <div class="card-glow"></div>
+            <div class="cert-badge-icon cert-color-red">🔒</div>
+            <div class="cert-info">
+              <h4>CISA</h4>
+              <span class="cert-issuer">ISACA</span>
+              <span class="cert-year">2023</span>
+            </div>
+          </div>
+          <div class="cert-card glass-card" data-cat="security">
+            <div class="card-glow"></div>
+            <div class="cert-badge-icon cert-color-red">🔒</div>
+            <div class="cert-info">
+              <h4>eJPT Junior Penetration Tester</h4>
+              <span class="cert-issuer">eLearnSecurity</span>
+              <span class="cert-year">2022</span>
+            </div>
+          </div>
+          <div class="cert-card glass-card" data-cat="security">
+            <div class="card-glow"></div>
+            <div class="cert-badge-icon cert-color-red">🔒</div>
+            <div class="cert-info">
+              <h4>Certified SOC Analyst (CSA)</h4>
+              <span class="cert-issuer">EC-Council</span>
+              <span class="cert-year">2023</span>
+            </div>
+          </div>
+          <div class="cert-card glass-card" data-cat="security">
+            <div class="card-glow"></div>
+            <div class="cert-badge-icon cert-color-red">🔒</div>
+            <div class="cert-info">
+              <h4>Palo Alto PCNSE</h4>
+              <span class="cert-issuer">Palo Alto Networks</span>
+              <span class="cert-year">2024</span>
+            </div>
+          </div>
+          <div class="cert-card glass-card" data-cat="security">
+            <div class="card-glow"></div>
+            <div class="cert-badge-icon cert-color-red">🔒</div>
+            <div class="cert-info">
+              <h4>GPEN – GIAC Penetration Tester</h4>
+              <span class="cert-issuer">GIAC / SANS</span>
+              <span class="cert-year">2024</span>
+            </div>
+          </div>
+          <div class="cert-card glass-card" data-cat="security">
+            <div class="card-glow"></div>
+            <div class="cert-badge-icon cert-color-red">🔒</div>
+            <div class="cert-info">
+              <h4>GSEC – GIAC Security Essentials</h4>
+              <span class="cert-issuer">GIAC / SANS</span>
+              <span class="cert-year">2022</span>
+            </div>
+          </div>
+          <div class="cert-card glass-card" data-cat="security">
+            <div class="card-glow"></div>
+            <div class="cert-badge-icon cert-color-red">🔒</div>
+            <div class="cert-info">
+              <h4>Fortinet NSE 8 Expert</h4>
+              <span class="cert-issuer">Fortinet</span>
+              <span class="cert-year">2025</span>
+            </div>
+          </div>
+          <div class="cert-card glass-card" data-cat="security">
+            <div class="card-glow"></div>
+            <div class="cert-badge-icon cert-color-red">🔒</div>
+            <div class="cert-info">
+              <h4>Microsoft SC-200 Security Operations</h4>
+              <span class="cert-issuer">Microsoft</span>
+              <span class="cert-year">2023</span>
+            </div>
+          </div>
+
+          <!-- ===== CLOUD ===== -->
+          <div class="cert-card glass-card" data-cat="cloud">
+            <div class="card-glow"></div>
+            <div class="cert-badge-icon cert-color-orange">☁️</div>
+            <div class="cert-info">
+              <h4>AWS Certified Solutions Architect – Associate</h4>
+              <span class="cert-issuer">Amazon Web Services</span>
+              <span class="cert-year">2022</span>
+            </div>
+          </div>
+          <div class="cert-card glass-card" data-cat="cloud">
+            <div class="card-glow"></div>
+            <div class="cert-badge-icon cert-color-orange">☁️</div>
+            <div class="cert-info">
+              <h4>AWS Certified Solutions Architect – Professional</h4>
+              <span class="cert-issuer">Amazon Web Services</span>
+              <span class="cert-year">2023</span>
+            </div>
+          </div>
+          <div class="cert-card glass-card" data-cat="cloud">
+            <div class="card-glow"></div>
+            <div class="cert-badge-icon cert-color-orange">☁️</div>
+            <div class="cert-info">
+              <h4>AWS Certified Security – Specialty</h4>
+              <span class="cert-issuer">Amazon Web Services</span>
+              <span class="cert-year">2023</span>
+            </div>
+          </div>
+          <div class="cert-card glass-card" data-cat="cloud">
+            <div class="card-glow"></div>
+            <div class="cert-badge-icon cert-color-orange">☁️</div>
+            <div class="cert-info">
+              <h4>AWS Certified Advanced Networking</h4>
+              <span class="cert-issuer">Amazon Web Services</span>
+              <span class="cert-year">2024</span>
+            </div>
+          </div>
+          <div class="cert-card glass-card" data-cat="cloud">
+            <div class="card-glow"></div>
+            <div class="cert-badge-icon cert-color-orange">☁️</div>
+            <div class="cert-info">
+              <h4>Google Cloud Professional Cloud Architect</h4>
+              <span class="cert-issuer">Google Cloud</span>
+              <span class="cert-year">2023</span>
+            </div>
+          </div>
+          <div class="cert-card glass-card" data-cat="cloud">
+            <div class="card-glow"></div>
+            <div class="cert-badge-icon cert-color-orange">☁️</div>
+            <div class="cert-info">
+              <h4>Google Cloud Professional Network Engineer</h4>
+              <span class="cert-issuer">Google Cloud</span>
+              <span class="cert-year">2024</span>
+            </div>
+          </div>
+          <div class="cert-card glass-card" data-cat="cloud">
+            <div class="card-glow"></div>
+            <div class="cert-badge-icon cert-color-orange">☁️</div>
+            <div class="cert-info">
+              <h4>Microsoft AZ-900 Azure Fundamentals</h4>
+              <span class="cert-issuer">Microsoft</span>
+              <span class="cert-year">2022</span>
+            </div>
+          </div>
+          <div class="cert-card glass-card" data-cat="cloud">
+            <div class="card-glow"></div>
+            <div class="cert-badge-icon cert-color-orange">☁️</div>
+            <div class="cert-info">
+              <h4>Microsoft AZ-104 Azure Administrator</h4>
+              <span class="cert-issuer">Microsoft</span>
+              <span class="cert-year">2022</span>
+            </div>
+          </div>
+          <div class="cert-card glass-card" data-cat="cloud">
+            <div class="card-glow"></div>
+            <div class="cert-badge-icon cert-color-orange">☁️</div>
+            <div class="cert-info">
+              <h4>Microsoft AZ-305 Azure Solutions Architect</h4>
+              <span class="cert-issuer">Microsoft</span>
+              <span class="cert-year">2023</span>
+            </div>
+          </div>
+          <div class="cert-card glass-card" data-cat="cloud">
+            <div class="card-glow"></div>
+            <div class="cert-badge-icon cert-color-orange">☁️</div>
+            <div class="cert-info">
+              <h4>Oracle Cloud Infrastructure Foundations</h4>
+              <span class="cert-issuer">Oracle</span>
+              <span class="cert-year">2023</span>
+            </div>
+          </div>
+          <div class="cert-card glass-card" data-cat="cloud">
+            <div class="card-glow"></div>
+            <div class="cert-badge-icon cert-color-orange">☁️</div>
+            <div class="cert-info">
+              <h4>Alibaba Cloud Associate – Cloud Computing</h4>
+              <span class="cert-issuer">Alibaba Cloud</span>
+              <span class="cert-year">2024</span>
+            </div>
+          </div>
+          <div class="cert-card glass-card" data-cat="cloud">
+            <div class="card-glow"></div>
+            <div class="cert-badge-icon cert-color-orange">☁️</div>
+            <div class="cert-info">
+              <h4>Certified Kubernetes Administrator (CKA)</h4>
+              <span class="cert-issuer">CNCF / Linux Foundation</span>
+              <span class="cert-year">2023</span>
+            </div>
+          </div>
+          <div class="cert-card glass-card" data-cat="cloud">
+            <div class="card-glow"></div>
+            <div class="cert-badge-icon cert-color-orange">☁️</div>
+            <div class="cert-info">
+              <h4>Certified Kubernetes Security Specialist (CKS)</h4>
+              <span class="cert-issuer">CNCF / Linux Foundation</span>
+              <span class="cert-year">2024</span>
+            </div>
+          </div>
+          <div class="cert-card glass-card" data-cat="cloud">
+            <div class="card-glow"></div>
+            <div class="cert-badge-icon cert-color-orange">☁️</div>
+            <div class="cert-info">
+              <h4>HashiCorp Terraform Associate</h4>
+              <span class="cert-issuer">HashiCorp</span>
+              <span class="cert-year">2023</span>
+            </div>
+          </div>
+
+          <!-- ===== DEVELOPMENT ===== -->
+          <div class="cert-card glass-card" data-cat="dev">
+            <div class="card-glow"></div>
+            <div class="cert-badge-icon cert-color-green">💻</div>
+            <div class="cert-info">
+              <h4>Meta Front-End Developer</h4>
+              <span class="cert-issuer">Meta / Coursera</span>
+              <span class="cert-year">2022</span>
+            </div>
+          </div>
+          <div class="cert-card glass-card" data-cat="dev">
+            <div class="card-glow"></div>
+            <div class="cert-badge-icon cert-color-green">💻</div>
+            <div class="cert-info">
+              <h4>Meta Back-End Developer</h4>
+              <span class="cert-issuer">Meta / Coursera</span>
+              <span class="cert-year">2022</span>
+            </div>
+          </div>
+          <div class="cert-card glass-card" data-cat="dev">
+            <div class="card-glow"></div>
+            <div class="cert-badge-icon cert-color-green">💻</div>
+            <div class="cert-info">
+              <h4>freeCodeCamp Responsive Web Design</h4>
+              <span class="cert-issuer">freeCodeCamp</span>
+              <span class="cert-year">2020</span>
+            </div>
+          </div>
+          <div class="cert-card glass-card" data-cat="dev">
+            <div class="card-glow"></div>
+            <div class="cert-badge-icon cert-color-green">💻</div>
+            <div class="cert-info">
+              <h4>freeCodeCamp JavaScript Algorithms &amp; Data Structures</h4>
+              <span class="cert-issuer">freeCodeCamp</span>
+              <span class="cert-year">2021</span>
+            </div>
+          </div>
+          <div class="cert-card glass-card" data-cat="dev">
+            <div class="cert-badge-icon cert-color-green">💻</div>
+            <div class="card-glow"></div>
+            <div class="cert-info">
+              <h4>Python for Everybody Specialization</h4>
+              <span class="cert-issuer">University of Michigan / Coursera</span>
+              <span class="cert-year">2021</span>
+            </div>
+          </div>
+          <div class="cert-card glass-card" data-cat="dev">
+            <div class="card-glow"></div>
+            <div class="cert-badge-icon cert-color-green">💻</div>
+            <div class="cert-info">
+              <h4>Django REST Framework Mastery</h4>
+              <span class="cert-issuer">Udemy</span>
+              <span class="cert-year">2022</span>
+            </div>
+          </div>
+          <div class="cert-card glass-card" data-cat="dev">
+            <div class="card-glow"></div>
+            <div class="cert-badge-icon cert-color-green">💻</div>
+            <div class="cert-info">
+              <h4>React – The Complete Guide</h4>
+              <span class="cert-issuer">Udemy</span>
+              <span class="cert-year">2022</span>
+            </div>
+          </div>
+          <div class="cert-card glass-card" data-cat="dev">
+            <div class="card-glow"></div>
+            <div class="cert-badge-icon cert-color-green">💻</div>
+            <div class="cert-info">
+              <h4>Node.js – The Complete Bootcamp</h4>
+              <span class="cert-issuer">Udemy</span>
+              <span class="cert-year">2022</span>
+            </div>
+          </div>
+          <div class="cert-card glass-card" data-cat="dev">
+            <div class="card-glow"></div>
+            <div class="cert-badge-icon cert-color-green">💻</div>
+            <div class="cert-info">
+              <h4>MySQL Bootcamp</h4>
+              <span class="cert-issuer">Udemy</span>
+              <span class="cert-year">2021</span>
+            </div>
+          </div>
+          <div class="cert-card glass-card" data-cat="dev">
+            <div class="card-glow"></div>
+            <div class="cert-badge-icon cert-color-green">💻</div>
+            <div class="cert-info">
+              <h4>Laravel PHP Framework – Complete Course</h4>
+              <span class="cert-issuer">Laracasts</span>
+              <span class="cert-year">2023</span>
+            </div>
+          </div>
+          <div class="cert-card glass-card" data-cat="dev">
+            <div class="card-glow"></div>
+            <div class="cert-badge-icon cert-color-green">💻</div>
+            <div class="cert-info">
+              <h4>GraphQL with React</h4>
+              <span class="cert-issuer">Udemy</span>
+              <span class="cert-year">2023</span>
+            </div>
+          </div>
+          <div class="cert-card glass-card" data-cat="dev">
+            <div class="card-glow"></div>
+            <div class="cert-badge-icon cert-color-green">💻</div>
+            <div class="cert-info">
+              <h4>TypeScript Complete Developer's Guide</h4>
+              <span class="cert-issuer">Udemy</span>
+              <span class="cert-year">2023</span>
+            </div>
+          </div>
+          <div class="cert-card glass-card" data-cat="dev">
+            <div class="card-glow"></div>
+            <div class="cert-badge-icon cert-color-green">💻</div>
+            <div class="cert-info">
+              <h4>Next.js 14 &amp; React – The Complete Guide</h4>
+              <span class="cert-issuer">Udemy</span>
+              <span class="cert-year">2024</span>
+            </div>
+          </div>
+
+          <!-- ===== DEVOPS ===== -->
+          <div class="cert-card glass-card" data-cat="devops">
+            <div class="card-glow"></div>
+            <div class="cert-badge-icon cert-color-purple">⚙️</div>
+            <div class="cert-info">
+              <h4>Docker Certified Associate (DCA)</h4>
+              <span class="cert-issuer">Docker</span>
+              <span class="cert-year">2022</span>
+            </div>
+          </div>
+          <div class="cert-card glass-card" data-cat="devops">
+            <div class="card-glow"></div>
+            <div class="cert-badge-icon cert-color-purple">⚙️</div>
+            <div class="cert-info">
+              <h4>CKAD – Certified Kubernetes App Developer</h4>
+              <span class="cert-issuer">CNCF</span>
+              <span class="cert-year">2023</span>
+            </div>
+          </div>
+          <div class="cert-card glass-card" data-cat="devops">
+            <div class="card-glow"></div>
+            <div class="cert-badge-icon cert-color-purple">⚙️</div>
+            <div class="cert-info">
+              <h4>Jenkins – CI/CD Pipelines Mastery</h4>
+              <span class="cert-issuer">Udemy</span>
+              <span class="cert-year">2022</span>
+            </div>
+          </div>
+          <div class="cert-card glass-card" data-cat="devops">
+            <div class="card-glow"></div>
+            <div class="cert-badge-icon cert-color-purple">⚙️</div>
+            <div class="cert-info">
+              <h4>GitLab CI/CD Professional</h4>
+              <span class="cert-issuer">GitLab</span>
+              <span class="cert-year">2023</span>
+            </div>
+          </div>
+          <div class="cert-card glass-card" data-cat="devops">
+            <div class="card-glow"></div>
+            <div class="cert-badge-icon cert-color-purple">⚙️</div>
+            <div class="cert-info">
+              <h4>Ansible for Network Automation</h4>
+              <span class="cert-issuer">Red Hat / Udemy</span>
+              <span class="cert-year">2022</span>
+            </div>
+          </div>
+          <div class="cert-card glass-card" data-cat="devops">
+            <div class="card-glow"></div>
+            <div class="cert-badge-icon cert-color-purple">⚙️</div>
+            <div class="cert-info">
+              <h4>Red Hat RHCSA</h4>
+              <span class="cert-issuer">Red Hat</span>
+              <span class="cert-year">2022</span>
+            </div>
+          </div>
+          <div class="cert-card glass-card" data-cat="devops">
+            <div class="card-glow"></div>
+            <div class="cert-badge-icon cert-color-purple">⚙️</div>
+            <div class="cert-info">
+              <h4>Red Hat RHCE</h4>
+              <span class="cert-issuer">Red Hat</span>
+              <span class="cert-year">2023</span>
+            </div>
+          </div>
+          <div class="cert-card glass-card" data-cat="devops">
+            <div class="card-glow"></div>
+            <div class="cert-badge-icon cert-color-purple">⚙️</div>
+            <div class="cert-info">
+              <h4>Prometheus &amp; Grafana – Monitoring Stack</h4>
+              <span class="cert-issuer">Udemy</span>
+              <span class="cert-year">2023</span>
+            </div>
+          </div>
+          <div class="cert-card glass-card" data-cat="devops">
+            <div class="card-glow"></div>
+            <div class="cert-badge-icon cert-color-purple">⚙️</div>
+            <div class="cert-info">
+              <h4>GitHub Actions – CI/CD Automation</h4>
+              <span class="cert-issuer">GitHub / LinkedIn Learning</span>
+              <span class="cert-year">2024</span>
+            </div>
+          </div>
+          <div class="cert-card glass-card" data-cat="devops">
+            <div class="card-glow"></div>
+            <div class="cert-badge-icon cert-color-purple">⚙️</div>
+            <div class="cert-info">
+              <h4>AWS DevOps Engineer – Professional</h4>
+              <span class="cert-issuer">Amazon Web Services</span>
+              <span class="cert-year">2024</span>
+            </div>
+          </div>
+          <div class="cert-card glass-card" data-cat="devops">
+            <div class="card-glow"></div>
+            <div class="cert-badge-icon cert-color-purple">⚙️</div>
+            <div class="cert-info">
+              <h4>Elastic Stack (ELK) Mastery</h4>
+              <span class="cert-issuer">Elastic</span>
+              <span class="cert-year">2023</span>
+            </div>
+          </div>
+          <div class="cert-card glass-card" data-cat="devops">
+            <div class="card-glow"></div>
+            <div class="cert-badge-icon cert-color-purple">⚙️</div>
+            <div class="cert-info">
+              <h4>Terraform – Automating Infrastructure</h4>
+              <span class="cert-issuer">HashiCorp / Udemy</span>
+              <span class="cert-year">2023</span>
+            </div>
+          </div>
+          <div class="cert-card glass-card" data-cat="devops">
+            <div class="card-glow"></div>
+            <div class="cert-badge-icon cert-color-purple">⚙️</div>
+            <div class="cert-info">
+              <h4>Microsoft DevOps AZ-400</h4>
+              <span class="cert-issuer">Microsoft</span>
+              <span class="cert-year">2024</span>
+            </div>
+          </div>
+
+          <!-- ===== DATA & AI ===== -->
+          <div class="cert-card glass-card" data-cat="data">
+            <div class="card-glow"></div>
+            <div class="cert-badge-icon cert-color-teal">🤖</div>
+            <div class="cert-info">
+              <h4>IBM Data Science Professional Certificate</h4>
+              <span class="cert-issuer">IBM / Coursera</span>
+              <span class="cert-year">2022</span>
+            </div>
+          </div>
+          <div class="cert-card glass-card" data-cat="data">
+            <div class="card-glow"></div>
+            <div class="cert-badge-icon cert-color-teal">🤖</div>
+            <div class="cert-info">
+              <h4>Machine Learning Specialization</h4>
+              <span class="cert-issuer">Stanford / Coursera</span>
+              <span class="cert-year">2022</span>
+            </div>
+          </div>
+          <div class="cert-card glass-card" data-cat="data">
+            <div class="card-glow"></div>
+            <div class="cert-badge-icon cert-color-teal">🤖</div>
+            <div class="cert-info">
+              <h4>Deep Learning Specialization</h4>
+              <span class="cert-issuer">DeepLearning.AI / Coursera</span>
+              <span class="cert-year">2023</span>
+            </div>
+          </div>
+          <div class="cert-card glass-card" data-cat="data">
+            <div class="card-glow"></div>
+            <div class="cert-badge-icon cert-color-teal">🤖</div>
+            <div class="cert-info">
+              <h4>TensorFlow Developer Certificate</h4>
+              <span class="cert-issuer">Google / TensorFlow</span>
+              <span class="cert-year">2023</span>
+            </div>
+          </div>
+          <div class="cert-card glass-card" data-cat="data">
+            <div class="card-glow"></div>
+            <div class="cert-badge-icon cert-color-teal">🤖</div>
+            <div class="cert-info">
+              <h4>Data Engineering with Python</h4>
+              <span class="cert-issuer">DataCamp</span>
+              <span class="cert-year">2023</span>
+            </div>
+          </div>
+          <div class="cert-card glass-card" data-cat="data">
+            <div class="card-glow"></div>
+            <div class="cert-badge-icon cert-color-teal">🤖</div>
+            <div class="cert-info">
+              <h4>AI for Everyone</h4>
+              <span class="cert-issuer">DeepLearning.AI / Coursera</span>
+              <span class="cert-year">2022</span>
+            </div>
+          </div>
+          <div class="cert-card glass-card" data-cat="data">
+            <div class="card-glow"></div>
+            <div class="cert-badge-icon cert-color-teal">🤖</div>
+            <div class="cert-info">
+              <h4>Microsoft AI-900 Azure AI Fundamentals</h4>
+              <span class="cert-issuer">Microsoft</span>
+              <span class="cert-year">2023</span>
+            </div>
+          </div>
+          <div class="cert-card glass-card" data-cat="data">
+            <div class="card-glow"></div>
+            <div class="cert-badge-icon cert-color-teal">🤖</div>
+            <div class="cert-info">
+              <h4>AWS Certified Machine Learning – Specialty</h4>
+              <span class="cert-issuer">Amazon Web Services</span>
+              <span class="cert-year">2024</span>
+            </div>
+          </div>
+          <div class="cert-card glass-card" data-cat="data">
+            <div class="card-glow"></div>
+            <div class="cert-badge-icon cert-color-teal">🤖</div>
+            <div class="cert-info">
+              <h4>Google Data Analytics Professional</h4>
+              <span class="cert-issuer">Google / Coursera</span>
+              <span class="cert-year">2023</span>
+            </div>
+          </div>
+          <div class="cert-card glass-card" data-cat="data">
+            <div class="card-glow"></div>
+            <div class="cert-badge-icon cert-color-teal">🤖</div>
+            <div class="cert-info">
+              <h4>Splunk Core Certified User</h4>
+              <span class="cert-issuer">Splunk</span>
+              <span class="cert-year">2023</span>
+            </div>
+          </div>
+
+          <!-- ===== PROJECT MANAGEMENT ===== -->
+          <div class="cert-card glass-card" data-cat="pm">
+            <div class="card-glow"></div>
+            <div class="cert-badge-icon cert-color-gold">📋</div>
+            <div class="cert-info">
+              <h4>PMP – Project Management Professional</h4>
+              <span class="cert-issuer">PMI</span>
+              <span class="cert-year">2023</span>
+            </div>
+          </div>
+          <div class="cert-card glass-card" data-cat="pm">
+            <div class="card-glow"></div>
+            <div class="cert-badge-icon cert-color-gold">📋</div>
+            <div class="cert-info">
+              <h4>CAPM – Certified Associate in PM</h4>
+              <span class="cert-issuer">PMI</span>
+              <span class="cert-year">2021</span>
+            </div>
+          </div>
+          <div class="cert-card glass-card" data-cat="pm">
+            <div class="card-glow"></div>
+            <div class="cert-badge-icon cert-color-gold">📋</div>
+            <div class="cert-info">
+              <h4>Scrum Master Certification (CSM)</h4>
+              <span class="cert-issuer">Scrum Alliance</span>
+              <span class="cert-year">2022</span>
+            </div>
+          </div>
+          <div class="cert-card glass-card" data-cat="pm">
+            <div class="card-glow"></div>
+            <div class="cert-badge-icon cert-color-gold">📋</div>
+            <div class="cert-info">
+              <h4>SAFe 6 – Scaled Agile Framework</h4>
+              <span class="cert-issuer">Scaled Agile</span>
+              <span class="cert-year">2023</span>
+            </div>
+          </div>
+          <div class="cert-card glass-card" data-cat="pm">
+            <div class="card-glow"></div>
+            <div class="cert-badge-icon cert-color-gold">📋</div>
+            <div class="cert-info">
+              <h4>ITIL 4 Foundation</h4>
+              <span class="cert-issuer">AXELOS</span>
+              <span class="cert-year">2022</span>
+            </div>
+          </div>
+          <div class="cert-card glass-card" data-cat="pm">
+            <div class="card-glow"></div>
+            <div class="cert-badge-icon cert-color-gold">📋</div>
+            <div class="cert-info">
+              <h4>ITIL 4 Managing Professional</h4>
+              <span class="cert-issuer">AXELOS</span>
+              <span class="cert-year">2023</span>
+            </div>
+          </div>
+          <div class="cert-card glass-card" data-cat="pm">
+            <div class="card-glow"></div>
+            <div class="cert-badge-icon cert-color-gold">📋</div>
+            <div class="cert-info">
+              <h4>ISO 27001 Lead Implementer</h4>
+              <span class="cert-issuer">PECB</span>
+              <span class="cert-year">2024</span>
+            </div>
+          </div>
+          <div class="cert-card glass-card" data-cat="pm">
+            <div class="card-glow"></div>
+            <div class="cert-badge-icon cert-color-gold">📋</div>
+            <div class="cert-info">
+              <h4>Six Sigma Black Belt</h4>
+              <span class="cert-issuer">ASQ</span>
+              <span class="cert-year">2024</span>
+            </div>
+          </div>
+          <div class="cert-card glass-card" data-cat="pm">
+            <div class="card-glow"></div>
+            <div class="cert-badge-icon cert-color-gold">📋</div>
+            <div class="cert-info">
+              <h4>COBIT 2019 Foundation</h4>
+              <span class="cert-issuer">ISACA</span>
+              <span class="cert-year">2023</span>
+            </div>
+          </div>
+          <div class="cert-card glass-card" data-cat="pm">
+            <div class="card-glow"></div>
+            <div class="cert-badge-icon cert-color-gold">📋</div>
+            <div class="cert-info">
+              <h4>Prince2 Practitioner</h4>
+              <span class="cert-issuer">AXELOS</span>
+              <span class="cert-year">2024</span>
+            </div>
+          </div>
+
+        </div><!-- /.cert-grid -->
+      </div><!-- /.cert-filter-wrapper -->
+    </section><!-- /#certificates -->
+
+    <!-- Statistics Section -->
+    <section class="stats-section">
+      <div class="stats-container">
+        <!-- Stat Item 1 -->
+        <div class="stat-item glass-card">
+          <div class="card-glow"></div>
+          <span class="stat-number projects"></span>
+          <span class="stat-label">Projects</span>
+        </div>
+
+        <!-- Stat Item 2 -->
+        <div class="stat-item glass-card">
+          <div class="card-glow"></div>
+          <span class="stat-number experience"></span>
+          <span class="stat-label">Years Experience</span>
+        </div>
+
+        <!-- Stat Item 3 -->
+        <div class="stat-item glass-card">
+          <div class="card-glow"></div>
+          <span class="stat-number clients"></span>
+          <span class="stat-label">Happy Clients</span>
+        </div>
+
+        <!-- Stat Item 4 -->
+        <div class="stat-item glass-card">
+          <div class="card-glow"></div>
+          <span class="stat-number certs"></span>
+          <span class="stat-label">Certifications</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials-section">
+      <div class="section-header">
+        <h2 class="section-title">Client Testimonials</h2>
+        <div class="title-bar"></div>
+      </div>
+      <div class="testimonials-container">
+        <!-- Testimonial 1 -->
+        <div class="testimonial-card glass-card">
+          <div class="card-glow"></div>
+          <div class="client-avatar">
+            <span class="avatar-initials">AS</span>
+          </div>
+          <h3 class="client-name">Alex Stevens</h3>
+          <h4 class="client-title">CTO, SecureLink Systems</h4>
+          <p class="client-review">
+            "Asaph redesigned our core network infrastructure and established an outstanding security posture. His
+            ability to build secure, robust routing architectures while developing a clean web control portal was
+            outstanding."
+          </p>
+        </div>
+
+        <!-- Testimonial 2 -->
+        <div class="testimonial-card glass-card">
+          <div class="card-glow"></div>
+          <div class="client-avatar">
+            <span class="avatar-initials">MK</span>
+          </div>
+          <h3 class="client-name">Marcus Kross</h3>
+          <h4 class="client-title">Director of Infrastructure, CloudCore</h4>
+          <p class="client-review">
+            "Asaph provided exemplary consultant services. He successfully migrated our legacy clusters to AWS securely
+            while implementing strict automated security auditing. An absolute professional."
+          </p>
+        </div>
+
+        <!-- Testimonial 3 -->
+        <div class="testimonial-card glass-card">
+          <div class="card-glow"></div>
+          <div class="client-avatar">
+            <span class="avatar-initials">HR</span>
+          </div>
+          <h3 class="client-name">Helena Rostova</h3>
+          <h4 class="client-title">Operations Director, BioTech Global</h4>
+          <p class="client-review">
+            "We hired Asaph to deploy next-generation firewalls and physically audit access control network paths. His
+            attention to detail, secure logging architecture, and clear support guides were excellent."
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+      <div class="section-header">
+        <h2 class="section-title">Secure Connection</h2>
+        <div class="title-bar"></div>
+      </div>
+      <div class="contact-container">
+        <div class="contact-info">
+          <h3 class="info-title">Contact Information</h3>
+          <p class="info-desc">Feel free to initiate an encrypted query. I am open to freelance contracts, architecture
+            audits, and software engineering roles.</p>
+
+          <div class="contact-details">
+            <!-- Email -->
+            <div class="detail-item">
+              <div class="detail-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                  stroke-width="2">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                  <polyline points="22,6 12,13 2,6" />
+                </svg>
+              </div>
+              <div class="detail-content">
+                <h4>Email</h4>
+                <a href="mailto:asaph.getzin@security-citadel.net">asaph.getzin@security-citadel.net</a>
+              </div>
+            </div>
+
+            <!-- Phone -->
+            <div class="detail-item">
+              <div class="detail-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                  stroke-width="2">
+                  <path
+                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                </svg>
+              </div>
+              <div class="detail-content">
+                <h4>Secure line</h4>
+                <a href="tel:+94729911621">+94 72 991 1621</a>
+              </div>
+            </div>
+
+            <!-- Location -->
+            <div class="detail-item">
+              <div class="detail-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                  stroke-width="2">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+              </div>
+              <div class="detail-content">
+                <h4>Base of operations</h4>
+                <p>Batticaloa Town, Sri Lanka</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="info-socials">
+            <a href="#" class="social-icon" aria-label="LinkedIn Profile">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                <rect x="2" y="9" width="4" height="12" />
+                <circle cx="4" cy="4" r="2" />
+              </svg>
+            </a>
+            <a href="#" class="social-icon" aria-label="GitHub Profile">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2">
+                <path
+                  d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <form class="contact-form glass-card" action="#" method="POST">
+          <div class="card-glow"></div>
+
+          <div class="form-group">
+            <input type="text" id="name" name="name" class="form-input" placeholder=" " required>
+            <label for="name" class="form-label">Full Name</label>
+            <span class="focus-glow"></span>
+          </div>
+
+          <div class="form-group">
+            <input type="email" id="email" name="email" class="form-input" placeholder=" " required>
+            <label for="email" class="form-label">Email Address</label>
+            <span class="focus-glow"></span>
+          </div>
+
+          <div class="form-group">
+            <input type="text" id="subject" name="subject" class="form-input" placeholder=" " required>
+            <label for="subject" class="form-label">Subject</label>
+            <span class="focus-glow"></span>
+          </div>
+
+          <div class="form-group">
+            <textarea id="message" name="message" class="form-input form-textarea" placeholder=" " required></textarea>
+            <label for="message" class="form-label">Message Payload</label>
+            <span class="focus-glow"></span>
+          </div>
+
+          <button type="submit" class="btn btn-submit">
+            Send Message
+            <svg class="btn-icon-right" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="22" y1="2" x2="11" y2="13" />
+              <polygon points="22 2 15 22 11 13 2 9 22 2" />
+            </svg>
+          </button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer Section -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <a href="#hero" class="logo">
+          <span class="logo-glow">Asaph</span>.Getzin
+        </a>
+        <p class="brand-text">Building resilient enterprise networks and modern secure web systems.</p>
+      </div>
+
+      <div class="footer-links">
+        <h3>Navigation</h3>
+        <ul>
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#experience">Timeline</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-socials">
+        <h3>Encrypted Nodes</h3>
+        <div class="social-links">
+          <a href="#" class="social-icon" aria-label="LinkedIn Account">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+              <rect x="2" y="9" width="4" height="12" />
+              <circle cx="4" cy="4" r="2" />
+            </svg>
+          </a>
+          <a href="#" class="social-icon" aria-label="GitHub Account">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2">
+              <path
+                d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 Asaph Getzin. All rights reserved. Encrypted Connection Verified.</p>
+    </div>
+
+    <!-- Scroll to Top Button -->
+    <a href="#hero" class="back-to-top" aria-label="Back to Top">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round">
+        <line x1="12" y1="19" x2="12" y2="5" />
+        <polyline points="5 12 12 5 19 12" />
+      </svg>
+    </a>
+  </footer>
+
+</body>
+
+</html>
